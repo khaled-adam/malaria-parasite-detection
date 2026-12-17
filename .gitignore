@@ -1,0 +1,15 @@
+# API keys and secrets
+kaggle.json
+
+# Dataset and archives
+malaria_data/
+*.zip
+
+# Large saved model weights
+*.h5
+*.keras
+
+# Jupyter and Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
