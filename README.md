@@ -65,6 +65,27 @@ The best model was selected by **validation ROC-AUC** (`Improved CNN`: `0.9914`)
 
 ---
 
+## Visualizations
+
+### Training Curves
+
+**Baseline CNN**
+<img width="1738" height="410" alt="image" src="https://github.com/user-attachments/assets/eeed1191-0b50-4a87-ab84-6e088b6608f5" />
+
+**Improved CNN**
+<img width="1711" height="398" alt="image" src="https://github.com/user-attachments/assets/c3affe11-4b19-4aa5-bc17-1b587bd124d4" />
+
+**EfficientNetB0**
+<img width="1721" height="420" alt="image" src="https://github.com/user-attachments/assets/079125d5-46ae-4297-a713-a7d208063345" />
+
+### Confusion Matrices
+<img width="1708" height="482" alt="image" src="https://github.com/user-attachments/assets/090473e2-cb9e-4e45-a010-18da27eca850" />
+
+### Patient-Level Infection Estimation
+<img width="570" height="586" alt="image" src="https://github.com/user-attachments/assets/531278e7-3756-4857-8dea-1d6cc3e001dc" />
+
+---
+
 ## Key Takeaways & Error Analysis
 
 * **Small custom CNN wins on efficiency and balance:** `Improved CNN` outperforms `Baseline CNN` by `+0.0033` test ROC-AUC while using roughly **2.8x fewer parameters**, and achieves stronger accuracy, specificity, precision, and AUC than `EfficientNetB0` with **~10x fewer parameters**.
