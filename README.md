@@ -85,7 +85,16 @@ The best model was selected by **validation ROC-AUC** (`Improved CNN`: `0.9914`)
 <img width="570" height="586" alt="image" src="https://github.com/user-attachments/assets/531278e7-3756-4857-8dea-1d6cc3e001dc" />
 
 ---
+## Interactive Web Interface (Gradio)
 
+A simple **Gradio** web interface (`app.py`) is included to test the trained **Improved CNN** model on uploaded blood cell images.
+
+<img width="1320" height="395" alt="image" src="https://github.com/user-attachments/assets/690c1af1-786f-4262-8f21-e4af0d83fc53" />
+<img width="1282" height="347" alt="Screenshot 2026-12-17 185505" src="https://github.com/user-attachments/assets/a6c22850-6d61-4288-9e33-3d5bdfa916c7" />
+
+
+To run locally: install `requirements.txt`, place `improved_cnn.keras` next to `app.py`, and run `python app.py`.
+--
 ## Key Takeaways & Error Analysis
 
 * **Small custom CNN wins on efficiency and balance:** `Improved CNN` outperforms `Baseline CNN` by `+0.0033` test ROC-AUC while using roughly **2.8x fewer parameters**, and achieves stronger accuracy, specificity, precision, and AUC than `EfficientNetB0` with **~10x fewer parameters**.
