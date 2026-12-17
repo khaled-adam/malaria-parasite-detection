@@ -1,4 +1,5 @@
 # Malaria Parasite Detection in Blood Cell Images
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/khaled-adam/malaria-parasite-detection/blob/main/demo.ipynb)
 
 An end-to-end deep learning and computer vision pipeline for classifying thin blood smear cell images as **Parasitized** or **Uninfected**, built with TensorFlow/Keras on the NIH Malaria dataset.
 
