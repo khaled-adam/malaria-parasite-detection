@@ -25,7 +25,7 @@ An end-to-end deep learning and computer vision pipeline for classifying thin bl
 * **Size:** 27,558 cell images (balanced between `Parasitized` and `Uninfected`), spanning roughly 200 patients estimated from filenames.
 * **Preprocessing:** Duplicate nested archive folder skipped cleanly; images resized to `128x128`. The dataset is **not** redistributed in this repository—download it directly via Kaggle using your own credentials.
 * **Test set composition (unseen patients):** 3,574 images (`2,001` Uninfected, `1,573` Parasitized).
-
+* **Demo samples:** A small set of unseen test cell images (from the patient-level test split) is included in `samples/` solely for quick testing in the Gradio demo—not the full dataset.
 ---
 
 ## Model Training Summary
